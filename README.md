@@ -6,7 +6,7 @@
 ![Status](https://img.shields.io/badge/status-experimental-orange)
 
 <p align="center">
-  <video src="new_year_sample.mp4" controls width="85%"></video>
+  <video src="https://raw.githubusercontent.com/R1y3n/PC3_ps4_newyear_mod/main/new_year_sample.mp4" controls width="85%"></video>
 </p>
 
 A small PS4 GoldHEN plugin for **Project CARS 3** (`CUSA16105`) that stages a "Happy New Year" show on track — no PC needed at runtime.
