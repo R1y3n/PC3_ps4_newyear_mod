@@ -5,6 +5,10 @@
 ![Type](https://img.shields.io/badge/type-GoldHEN%20plugin-gold)
 ![Status](https://img.shields.io/badge/status-experimental-orange)
 
+<p align="center">
+  <video src="new_year_sample.mp4" controls width="85%"></video>
+</p>
+
 A small PS4 GoldHEN plugin for **Project CARS 3** (`CUSA16105`) that stages a "Happy New Year" show on track — no PC needed at runtime.
 
 When armed, the plugin patches the running game to hold the AI cars in place and drive a timed show: rev build-up, headlight sweeps, steering wiggles, a 10-second countdown, then a midnight celebration. It can trigger on real local midnight (from the console's time zone) or run as a 90-second rehearsal.
