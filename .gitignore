@@ -1,0 +1,14 @@
+ps4debug-ng_v1.3.5_release_2026-12-19.bin
+FINDINGS_pc3_ai_rev.md
+cmd.sh
+pc3_ai_revmax_nomove_patch.py
+pc3_ai_patch_send.py
+HANDOFF_pc3_ai_rev.md
+app0/
+__pycache__/
+capture/old_version
+*.bin
+*.gz
+*.txt
+goldhen_plugin/bin/
+goldhen_plugin/build/
